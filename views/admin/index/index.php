@@ -6,6 +6,7 @@
  * @package Contribution
  */
 
+queue_css_file('getting-started');
 contribution_admin_header(array('Dashboard'));
 ?>
 
@@ -18,25 +19,23 @@ echo $this->partial('contribution-navigation.php');
     <div id="getting-started">
     <h2>Getting Started</h2>
     <p>A basic contribution form is installed and ready to ask users to submit a Story or Image type, and to include their name and email address. If you want to modify the form, follow the steps below.</p>  
-    <dl>
-        <dt>1. Modify the contribution form:</dt>
-        <dd>
+    <ol>
+        <li>Modify the contribution form:
             <ul>
                 <li>Choose item types you wish visitors to share in <a href="<?php echo url('contribution/types'); ?>">Contribution Types</a></li>
                 <li>Pick the fields you want users to complete by editing each item type in <a href="<?php echo url('contribution/types'); ?>">Contribution Types</a></li>
                 <li>Create questions about contributors in <a href="<?php echo url('contribution/contributor-metadata'); ?>">Contributor Questions</a></li>
             </ul>
-        </dd>
-        <dt>2. Configure settings for submitting contributions:</dt>
-        <dd>
+        </li>
+        <li>Configure settings for submitting contributions:
             <ul>
                 <li>Set the terms of service for contributing to the site in <a href="<?php echo url('contribution/settings'); ?>">Submission Settings</a></li>
                 <li>Set up an auto-generated email to send to all contributors after they submit their contribution in <a href="<?php echo url('contribution/settings'); ?>">Submission Settings</a></li>
                 <li>Specify a collection for new contributed items in <a href="<?php echo url('contribution/settings'); ?>">Submission Settings</a></li>
             </ul>
-        </dd>
-        <dt>3. Browse contributors' names, emails, and items in <a href="<?php echo url('contribution/contributors'); ?>">Contributors</a></dt>
-    </dl>
+        </li>
+        <li>Browse contributors' names, emails, and items in <a href="<?php echo url('contribution/contributors'); ?>">Contributors</a></li>
+    </ol>
     </div>
 </div>
 <?php echo foot(); ?>
