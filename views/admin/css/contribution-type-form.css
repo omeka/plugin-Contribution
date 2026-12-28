@@ -76,3 +76,8 @@ input.prompt {
 	margin: 0 0 0 1rem;
 	padding-bottom: 0;
 }
+
+#types-table-body th {
+    background-color: #fff;
+    font-weight: bold;
+}

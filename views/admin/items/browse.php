@@ -48,7 +48,7 @@ if (!Omeka_Captcha::isConfigured()): ?>
         <thead id="types-table-head">
             <tr>
                 <?php if ($allowToManage): ?>
-                <th class="batch-edit-heading"><?php echo __('Select'); ?></th>
+                <th class="batch-edit-heading" scope="col"><?php echo __('Select'); ?></th>
                 <?php endif;
                 $browseHeadings[__('Item')] = null;
                 $browseHeadings[__('Contributor')] = 'contributor';

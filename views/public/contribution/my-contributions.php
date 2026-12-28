@@ -13,10 +13,10 @@ echo head(array(
         <table aria-labelledby="content-heading">
             <thead>
                 <tr>
-                    <th><?php echo __('Public'); ?></th>
-                    <th><?php echo __('Anonymous'); ?></th>
-                    <th><?php echo __('Item'); ?></th>
-                    <th><?php echo __('Added'); ?></th>
+                    <th scope="col"><?php echo __('Public'); ?></th>
+                    <th scope="col"><?php echo __('Anonymous'); ?></th>
+                    <th scope="col"><?php echo __('Item'); ?></th>
+                    <th scope="col"><?php echo __('Added'); ?></th>
                 </tr>
             </thead>
             <tbody>
