@@ -10,7 +10,7 @@ echo head(array(
 <?php if ($total_results): ?>
     <form method='post'>
     <div class="table-responsive">
-        <table>
+        <table aria-labelledby="content-heading">
             <thead>
                 <tr>
                     <th><?php echo __('Public'); ?></th>
