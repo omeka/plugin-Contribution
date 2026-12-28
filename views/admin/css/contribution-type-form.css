@@ -63,3 +63,8 @@ input.prompt {
 .drawer-contents .inputs input[type="checkbox"] {
 	margin: 0;
 }
+
+#types-table-body th {
+	background-color: #fff;
+	font-weight: bold;
+}

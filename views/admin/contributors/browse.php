@@ -25,10 +25,10 @@ else:
     <table aria-labelledby="content-heading">
         <thead id="types-table-head">
             <tr>
-                <th><?php echo __('ID'); ?></th>
-                <th><?php echo __('Name'); ?></th>
-                <th><?php echo __('Email'); ?></th>
-                <th><?php echo __('Contributions'); ?></th>
+                <th scope="col"><?php echo __('ID'); ?></th>
+                <th scope="col"><?php echo __('Name'); ?></th>
+                <th scope="col"><?php echo __('Email'); ?></th>
+                <th scope="col"><?php echo __('Contributions'); ?></th>
             </tr>
         </thead>
         <tbody id="types-table-body">
