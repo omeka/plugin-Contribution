@@ -22,7 +22,7 @@ if (empty($contribution_contributors)):
 else:
 ?>
     <div class="pagination"><?php echo pagination_links(); ?></div>
-    <table>
+    <table aria-labelledby="content-heading">
         <thead id="types-table-head">
             <tr>
                 <th><?php echo __('ID'); ?></th>

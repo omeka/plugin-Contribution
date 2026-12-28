@@ -17,9 +17,9 @@ echo $this->partial('contribution-navigation.php');
 
 <div id="primary">
     <?php echo flash(); ?>
-    <h2>Basic Metadata</h2>
+    <h2 id="basic-heading">Basic Metadata</h2>
     <div class="table-responsive">
-    <table>
+    <table aria-labelledby="basic-heading">
         <tr>
             <th>Name</th>
             <td><?php echo html_escape($contribution_contributor->name); ?></td>
@@ -34,9 +34,9 @@ echo $this->partial('contribution-navigation.php');
         </tr>
     </table>
     </div>
-    <h2>Custom Metadata</h2>
+    <h2 id="custom-heading">Custom Metadata</h2>
     <div class="table-responsive">
-    <table>
+    <table aria-labelledby="custom-heading">
         <?php foreach ($customMetadata as $metadataName => $metadataValue): ?>
         <tr>
             <th><?php echo html_escape($metadataName); ?></th>

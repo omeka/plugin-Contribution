@@ -21,7 +21,7 @@ echo $this->partial('contribution-navigation.php');
 <div id="primary">
     <?php echo flash(); ?>
 
-    <table>
+    <table aria-labelledby="content-heading">
         <thead id="types-table-head">
             <tr>
                 <th><?php echo __("Name"); ?></th>
