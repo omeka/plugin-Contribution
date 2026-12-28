@@ -20,8 +20,8 @@
     margin: 0 10px 0 0;
     width: 20%;
 }
+
 .contribution .item-thumbnail img {
-    -moz-box-sizing: border-box;
     border: 1px solid #E4E5DE;
     display: block;
     float: left;
@@ -31,7 +31,7 @@
 
 .contribution.toggle-status {
     display: flex;
-    align-items; center;
+    align-items: center;
 }
 
 .contribution.toggle-status:before {
