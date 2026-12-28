@@ -7,12 +7,12 @@
 <?php if($action == 'add'): ?>
     <div class="field">
         <div class="two columns alpha">
-            <label><?php echo __("Item Type"); ?></label>
+            <?php echo $this->formLabel('item_type_id', __('Item Type')); ?>
         </div>
         <div class="inputs five columns omega">
-            <p class="explanation"><?php echo __("The Item Type, from your site's list of types, you would like to use."); ?></p>
+            <p class="explanation" id="item_type_id-explanation"><?php echo __("The Item Type, from your site's list of types, you would like to use."); ?></p>
             <div class="input-block">
-               <?php echo $this->formSelect('item_type_id', $contribution_type->item_type_id, array(), $itemTypeOptions); ?>
+               <?php echo $this->formSelect('item_type_id', $contribution_type->item_type_id, ['aria-describedby' => 'item_type_id-explanation'], $itemTypeOptions); ?>
             </div>
         </div>
      </div>
@@ -22,24 +22,24 @@
 
     <div class="field">
         <div class="two columns alpha">
-            <label><?php echo __("Display Name"); ?></label>
+            <?php echo $this->formLabel('display_name', __('Display Name')); ?>
         </div>
         <div class="inputs five columns omega">
-            <p class="explanation"><?php echo __("The label you would like to use for this contribution type. If blank, the Item Type name will be used."); ?></p>
+            <p class="explanation" id="display_name-explanation"><?php echo __("The label you would like to use for this contribution type. If blank, the Item Type name will be used."); ?></p>
             <div class="input-block">
-             <?php echo $this->formText('display_name', $contribution_type->display_name, array()); ?>
+             <?php echo $this->formText('display_name', $contribution_type->display_name, ['aria-describedby' => 'display_name-explanation']); ?>
             </div>
         </div>
      </div>
 
      <div class="field">
         <div class="two columns alpha">
-            <label><?php echo __("Allow File Upload Via Form"); ?></label>
+            <?php echo $this->formLabel('file_permissions', __('Allow File Upload Via Form')); ?>
         </div>
         <div class="inputs five columns omega">
-            <p class="explanation"><?php echo __("Enable or disable file uploads through the public contribution form. If set to &#8220;Required,&#8220; users must add a file to their contribution when selecting this item type."); ?></p>
+            <p class="explanation" id="file_permissions-explanation"><?php echo __("Enable or disable file uploads through the public contribution form. If set to &#8220;Required,&#8220; users must add a file to their contribution when selecting this item type."); ?></p>
             <div class="input-block">
-               <?php echo $this->formSelect('file_permissions', $contribution_type->file_permissions, array(), ContributionType::getPossibleFilePermissions()); ?>
+               <?php echo $this->formSelect('file_permissions', $contribution_type->file_permissions, ['aria-describedby' => 'file_permissions-explanation'], ContributionType::getPossibleFilePermissions()); ?>
             </div>
         </div>
      </div>
