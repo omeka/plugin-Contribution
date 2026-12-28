@@ -16,15 +16,15 @@ $type = isset($contribution_contributor_field->type) ? $contribution_contributor
             <div class="field">
                 <?php echo $this->formLabel('prompt', 'Question'); ?>
                 <div class="inputs">
-                    <?php echo $this->formText('prompt', $prompt, array('class' => 'textinput', 'size' => '60')); ?>
-                    <p class="explanation">The text of the question to ask contributors.</p>
+                    <p class="explanation" id="prompt-explanation">The text of the question to ask contributors.</p>
+                    <?php echo $this->formText('prompt', $prompt, ['class' => 'textinput', 'size' => '60', 'aria-describedby' => 'prompt-explanation']); ?>
                 </div>
             </div>
             <div class="field">
                 <?php echo $this->formLabel('type', 'Select Size of Field'); ?>
                 <div class="inputs">
-                    <?php echo contribution_select_field_data_type('type', $type); ?>
-                    <p class="explanation">Choose text box size given to users for answering this question.</p>
+                    <p class="explanation" id="type-explanation">Choose text box size given to users for answering this question.</p>
+                    <?php echo contribution_select_field_data_type('type', $type, ['aria-describedby' => 'type-explanation"']); ?>
                 </div>
             </div>
         </section>
