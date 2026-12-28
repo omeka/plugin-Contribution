@@ -1,0 +1,9 @@
+#getting-started ol > li {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+#getting-started ol > li p,
+#getting-started ol > li ul {
+    font-weight: normal;
+}
