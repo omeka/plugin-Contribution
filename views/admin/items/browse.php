@@ -44,7 +44,7 @@ if (!Omeka_Captcha::isConfigured()): ?>
             <?php endif; ?>
         </div>
         <div class="table-responsive">
-        <table id="contributions" cellspacing="0" cellpadding="0">
+        <table id="contributions" aria-labelledby="content-heading" cellspacing="0" cellpadding="0">
         <thead id="types-table-head">
             <tr>
                 <?php if ($allowToManage): ?>
